@@ -1,0 +1,15 @@
+# Xcode
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+**/xcuserdata/
+DerivedData/
+build/
+# SwiftPM
+.swiftpm/
+# CocoaPods (commit Pods/ only if you must)
+Pods/
+# Carthage
+Carthage/Build/
+# Fastlane
+fastlane/report.xml
